@@ -1,0 +1,5 @@
+belajar pemrograman
+mengenai pengertian tipe data
+query database
+relasi database
+belajar menggunakan git
